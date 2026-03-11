@@ -1,4 +1,4 @@
-# Sistema de Gerenciamento de Estoque para floricultura
+# Sistema de Gerenciamento de Estoque para floricultura - Versão Feature
 
 Esse projeto é um sistema de gerenciamento de estoque para floricultura, desenvolvido a fim de automatizar os processos internos.
 
